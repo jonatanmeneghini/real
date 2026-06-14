@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Royal World League — A organização esportiva mais respeitada do mundo / The world's most respected sports organization" />
+  <meta name="keywords" content="RWL, Royal World League, Liga Real Brasil, Copa Real, franquias esportivas, investimento esportivo" />
+  <meta property="og:title" content="Royal World League — RWL" />
+  <meta property="og:description" content="A primeira rede global de franquias esportivas territoriais independentes." />
+  <meta property="og:type" content="website" />
+  <title>RWL — Royal World League</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <div class="logo-emblem">⚜</div>
+        <div class="logo-text">
+          <span class="logo-main">RWL</span>
+          <span class="logo-sub">Royal World League</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"        data-pt="Início"      data-en="Home">Início</a></li>
+        <li><a href="#about"       data-pt="Sobre"       data-en="About">Sobre</a></li>
+        <li><a href="#franchises"  data-pt="Franquias"   data-en="Franchises">Franquias</a></li>
+        <li><a href="#competition" data-pt="Copa Real"   data-en="Copa Real">Copa Real</a></li>
+        <li><a href="#investors"   data-pt="Investidores" data-en="Investors">Investidores</a></li>
+        <li><a href="#contact"     data-pt="Contato"     data-en="Contact">Contato</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Language Toggle -->
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="btnPT" onclick="setLang('pt')">PT</button>
+          <span class="lang-divider">|</span>
+          <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+        </div>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO — HOME
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Animated background particles -->
+    <div class="hero-particles" id="particles"></div>
+
+    <!-- Gold lines decoration -->
+    <div class="hero-lines">
+      <div class="line line-1"></div>
+      <div class="line line-2"></div>
+      <div class="line line-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Badge -->
+      <div class="hero-badge" data-pt="Fundada em 2026 • Chapecó, Brasil" data-en="Founded in 2026 • Chapecó, Brazil">
+        Fundada em 2026 • Chapecó, Brasil
+      </div>
+
+      <!-- Emblem -->
+      <div class="hero-emblem">⚜</div>
+
+      <!-- Title -->
+      <h1 class="hero-title">
+        <span class="title-royal">Royal</span>
+        <span class="title-world">World</span>
+        <span class="title-league">League</span>
+      </h1>
+
+      <!-- Tagline -->
+      <p class="hero-tagline"
+         data-pt="A organização esportiva mais respeitada do mundo"
+         data-en="The world's most respected sports organization">
+        A organização esportiva mais respeitada do mundo
+      </p>
+
+      <!-- Stats Bar -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="27">0</span>
+          <span class="stat-label" data-pt="Franquias" data-en="Franchises">Franquias</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="27">0</span>
+          <span class="stat-label" data-pt="Estados" data-en="States">Estados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="1">0</span>
+          <span class="stat-label" data-pt="Liga independente" data-en="Independent league">Liga independente</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="2027">0</span>
+          <span class="stat-label" data-pt="Estreia" data-en="Debut">Estreia</span>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div class="hero-ctas">
+        <a href="#investors" class="btn btn-primary">
+          <span data-pt="Seja Investidor" data-en="Become an Investor">Seja Investidor</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#about" class="btn btn-secondary">
+          <span data-pt="Conheça a RWL" data-en="Discover RWL">Conheça a RWL</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span data-pt="Role para baixo" data-en="Scroll down">Role para baixo</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MANIFESTO STRIP
+  ═══════════════════════════════════════════ -->
+  <section class="manifesto-strip">
+    <div class="strip-track">
+      <div class="strip-items">
+        <span>⚜ IDENTIDADE TERRITORIAL</span>
+        <span>◆ GOVERNANÇA PRIVADA</span>
+        <span>⚜ INDEPENDÊNCIA TOTAL</span>
+        <span>◆ 27 ESTADOS</span>
+        <span>⚜ EQUILÍBRIO COMPETITIVO</span>
+        <span>◆ EXPANSÃO GLOBAL</span>
+        <span>⚜ IDENTITY. TERRITORY. LEGACY.</span>
+        <span>◆ ROYAL WORLD LEAGUE</span>
+        <!-- Duplicado para loop infinito -->
+        <span>⚜ IDENTIDADE TERRITORIAL</span>
+        <span>◆ GOVERNANÇA PRIVADA</span>
+        <span>⚜ INDEPENDÊNCIA TOTAL</span>
+        <span>◆ 27 ESTADOS</span>
+        <span>⚜ EQUILÍBRIO COMPETITIVO</span>
+        <span>◆ EXPANSÃO GLOBAL</span>
+        <span>⚜ IDENTITY. TERRITORY. LEGACY.</span>
+        <span>◆ ROYAL WORLD LEAGUE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT — SOBRE A RWL
+  ═══════════════════════════════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="section-header">
+        <span class="section-tag" data-pt="Quem somos" data-en="Who we are">Quem somos</span>
+        <h2 class="section-title" data-pt="Sobre a Royal World League" data-en="About the Royal World League">
+          Sobre a Royal World League
+        </h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- About Grid -->
+      <div class="about-grid">
+
+        <!-- Left: Text -->
+        <div class="about-text">
+          <p class="about-lead"
+             data-pt="A RWL é a primeira rede global de franquias de clubes esportivos territoriais, totalmente independente de federações tradicionais."
+             data-en="RWL is the world's first global network of territorial sports club franchises, completely independent from traditional federations.">
+            A RWL é a primeira rede global de franquias de clubes esportivos territoriais, totalmente independente de federações tradicionais.
+          </p>
+          <p class="about-body"
+             data-pt="Nascemos em Chapecó, no coração do Sul do Brasil, com uma missão clara: criar a liga esportiva que o Brasil — e o mundo — merece. Uma liga com identidade real, governança de excelência e respeito ao torcedor de cada estado."
+             data-en="Born in Chapecó, in the heart of southern Brazil, with a clear mission: to create the sports league that Brazil — and the world — deserves. A league with genuine identity, governance excellence, and respect for fans of each state.">
+            Nascemos em Chapecó, no coração do Sul do Brasil, com uma missão clara: criar a liga esportiva que o Brasil — e o mundo — merece.
+          </p>
+
+          <!-- Pillars -->
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-icon">🗺️</div>
+              <h4 data-pt="Territorial" data-en="Territorial">Territorial</h4>
+              <p data-pt="Um clube por estado. Identidade genuína." data-en="One club per state. Genuine identity.">Um clube por estado. Identidade genuína.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🏛️</div>
+              <h4 data-pt="Independente" data-en="Independent">Independente</h4>
+              <p data-pt="Zero vínculo com FIFA ou CBF." data-en="Zero ties to FIFA or CBF.">Zero vínculo com FIFA ou CBF.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">💼</div>
+              <h4 data-pt="Privado" data-en="Private">Privado</h4>
+              <p data-pt="100% SAF. Gestão profissional." data-en="100% SAF. Professional management.">100% SAF. Gestão profissional.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🌍</div>
+              <h4 data-pt="Global" data-en="Global">Global</h4>
+              <p data-pt="Modelo replicável para o mundo." data-en="Scalable model for the world.">Modelo replicável para o mundo.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: MVV Cards -->
+        <div class="mvv-cards">
+          <div class="mvv-card">
+            <div class="mvv-icon">🎯</div>
+            <h3 data-pt="Missão" data-en="Mission">Missão</h3>
+            <p data-pt="Ser a organização esportiva mais respeitada do mundo, conectando territórios, atletas e torcedores através de um modelo de franquias inovador e com governança de excelência."
+               data-en="To be the world's most respected sports organization, connecting territories, athletes and fans through an innovative franchise model with governance excellence.">
+              Ser a organização esportiva mais respeitada do mundo, conectando territórios, atletas e torcedores através de um modelo de franquias inovador e com governança de excelência.
+            </p>
+          </div>
+          <div class="mvv-card">
+            <div class="mvv-icon">🔭</div>
+            <h3 data-pt="Visão" data-en="Vision">Visão</h3>
+            <p data-pt="Ser a maior rede global de franquias esportivas territoriais até 2045, presente em todos os continentes, com franquias avaliadas em R$ 1 bilhão cada."
+               data-en="To become the world's largest global network of territorial sports franchises by 2045, present on every continent, with franchises valued at R$ 1 billion each.">
+              Ser a maior rede global de franquias esportivas territoriais até 2045, presente em todos os continentes, com franquias avaliadas em R$ 1 bilhão cada.
+            </p>
+          </div>
+          <div class="mvv-card">
+            <div class="mvv-icon">💎</div>
+            <h3 data-pt="Valores" data-en="Values">Valores</h3>
+            <ul>
+              <li data-pt="Integridade acima de tudo" data-en="Integrity above all">Integridade acima de tudo</li>
+              <li data-pt="Identidade territorial genuína" data-en="Genuine territorial identity">Identidade territorial genuína</li>
+              <li data-pt="Inovação constante" data-en="Constant innovation">Inovação constante</li>
+              <li data-pt="Transparência com investidores" data-en="Transparency with investors">Transparência com investidores</li>
+              <li data-pt="Equilíbrio competitivo" data-en="Competitive balance">Equilíbrio competitivo</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FRANCHISES — FRANQUIAS
+  ═══════════════════════════════════════════ -->
+  <section class="section franchises-section" id="franchises">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag" data-pt="Territórios exclusivos" data-en="Exclusive territories">Territórios exclusivos</span>
+        <h2 class="section-title" data-pt="As 27 Franquias RWL" data-en="The 27 RWL Franchises">As 27 Franquias RWL</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle"
+           data-pt="Um clube por estado. Um monopólio territorial. Uma oportunidade histórica de investimento."
+           data-en="One club per state. A territorial monopoly. A historic investment opportunity.">
+          Um clube por estado. Um monopólio territorial. Uma oportunidade histórica de investimento.
+        </p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="franchise-filters">
+        <button class="filter-btn active" data-filter="all" data-pt="Todos" data-en="All">Todos</button>
+        <button class="filter-btn" data-filter="elite"    data-pt="Elite"    data-en="Elite">Elite</button>
+        <button class="filter-btn" data-filter="premium"  data-pt="Premium"  data-en="Premium">Premium</button>
+        <button class="filter-btn" data-filter="gold"     data-pt="Gold"     data-en="Gold">Gold</button>
+        <button class="filter-btn" data-filter="growth"   data-pt="Growth"   data-en="Growth">Growth</button>
+        <button class="filter-btn" data-filter="emerging" data-pt="Emerging" data-en="Emerging">Emerging</button>
+      </div>
+
+      <!-- Franchise Grid -->
+      <div class="franchise-grid" id="franchiseGrid">
+        <!-- Gerado pelo JS -->
+      </div>
+
+      <!-- Investment Table -->
+      <div class="investment-table-wrap">
+        <h3 class="table-title" data-pt="Tabela de Investimento por Categoria" data-en="Investment Table by Category">
+          Tabela de Investimento por Categoria
+        </h3>
+        <div class="table-responsive">
+          <table class="investment-table">
+            <thead>
+              <tr>
+                <th data-pt="Categoria" data-en="Category">Categoria</th>
+                <th data-pt="Estados" data-en="States">Estados</th>
+                <th data-pt="Investimento (10%)" data-en="Investment (10%)">Investimento (10%)</th>
+                <th data-pt="Valuation Implícito" data-en="Implied Valuation">Valuation Implícito</th>
+                <th data-pt="Meta 2045" data-en="2045 Target">Meta 2045</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="tier-elite">
+                <td><span class="tier-badge elite">💎 Elite</span></td>
+                <td data-pt="São Paulo" data-en="São Paulo">São Paulo</td>
+                <td>R$ 5M — R$ 10M</td>
+                <td>R$ 50M — R$ 100M</td>
+                <td>R$ 1 Bilhão+</td>
+              </tr>
+              <tr class="tier-premium">
+                <td><span class="tier-badge premium">🥇 Premium</span></td>
+                <td data-pt="RJ, MG, BA, CE, PE, PR, SC, RS, DF" data-en="RJ, MG, BA, CE, PE, PR, SC, RS, DF">RJ, MG, BA, CE, PE, PR, SC, RS, DF</td>
+                <td>R$ 2M — R$ 5M</td>
+                <td>R$ 20M — R$ 50M</td>
+                <td>R$ 700M+</td>
+              </tr>
+              <tr class="tier-gold">
+                <td><span class="tier-badge gold">🥈 Gold</span></td>
+                <td data-pt="MA, PB, RN, PA, AM, GO, MS, MT, ES" data-en="MA, PB, RN, PA, AM, GO, MS, MT, ES">MA, PB, RN, PA, AM, GO, MS, MT, ES</td>
+                <td>R$ 1M — R$ 2M</td>
+                <td>R$ 10M — R$ 20M</td>
+                <td>R$ 300M+</td>
+              </tr>
+              <tr class="tier-emerging">
+                <td><span class="tier-badge emerging">🥉 Emerging</span></td>
+                <td data-pt="AC, AP, RR, RO, TO, SE, AL, PI" data-en="AC, AP, RR, RO, TO, SE, AL, PI">AC, AP, RR, RO, TO, SE, AL, PI</td>
+                <td>R$ 500K — R$ 1M</td>
+                <td>R$ 5M — R$ 10M</td>
+                <td>R$ 100M+</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       COMPETITION — COPA REAL DO BRASIL
+  ═══════════════════════════════════════════ -->
+  <section class="section competition-section" id="competition">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag" data-pt="A competição" data-en="The competition">A competição</span>
+        <h2 class="section-title" data-pt="Copa Real do Brasil" data-en="Copa Real do Brasil">Copa Real do Brasil</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle"
+           data-pt="A primeira competição territorial de futebol profissional independente do Brasil. Começa em 2027."
+           data-en="Brazil's first independent professional territorial football competition. Starting in 2027.">
+          A primeira competição territorial de futebol profissional independente do Brasil. Começa em 2027.
+        </p>
+      </div>
+
+      <!-- Competition Info -->
+      <div class="competition-grid">
+
+        <!-- Format -->
+        <div class="comp-card format-card">
+          <div class="comp-card-header">
+            <i class="fas fa-trophy"></i>
+            <h3 data-pt="Formato" data-en="Format">Formato</h3>
+          </div>
+          <div class="comp-phases">
+            <div class="phase">
+              <div class="phase-num">01</div>
+              <div class="phase-info">
+                <h4 data-pt="Fase de Grupos" data-en="Group Stage">Fase de Grupos</h4>
+                <p data-pt="27 franquias em 3 grupos de 9. Fev — Jun 2027." data-en="27 franchises in 3 groups of 9. Feb — Jun 2027.">27 franquias em 3 grupos de 9. Fev — Jun 2027.</p>
+              </div>
+            </div>
+            <div class="phase">
+              <div class="phase-num">02</div>
+              <div class="phase-info">
+                <h4 data-pt="Quartas de Final" data-en="Quarter-Finals">Quartas de Final</h4>
+                <p data-pt="8 franquias classificadas. Agosto 2027." data-en="8 qualified franchises. August 2027.">8 franquias classificadas. Agosto 2027.</p>
+              </div>
+            </div>
+            <div class="phase">
+              <div class="phase-num">03</div>
+              <div class="phase-info">
+                <h4 data-pt="Semifinais" data-en="Semi-Finals">Semifinais</h4>
+                <p data-pt="4 franquias. Outubro 2027." data-en="4 franchises. October 2027.">4 franquias. Outubro 2027.</p>
+              </div>
+            </div>
+            <div class="phase">
+              <div class="phase-num">04</div>
+              <div class="phase-info">
+                <h4 data-pt="Grande Final" data-en="Grand Final">Grande Final</h4>
+                <p data-pt="Jogo único. Cidade-sede. Dezembro 2027." data-en="Single match. Host city. December 2027.">Jogo único. Cidade-sede. Dezembro 2027.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Differentials -->
+        <div class="comp-card diff-card">
+          <div class="comp-card-header">
+            <i class="fas fa-star"></i>
+            <h3 data-pt="Diferenciais" data-en="Differentials">Diferenciais</h3>
+          </div>
+          <div class="diff-list">
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Regra de raízes — atletas com vínculo com o estado" data-en="Roots rule — athletes with state connections">Regra de raízes — atletas com vínculo com o estado</p>
+            </div>
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Teto salarial igual para todos — equilíbrio real" data-en="Equal salary cap for all — true balance">Teto salarial igual para todos — equilíbrio real</p>
+            </div>
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Jogos itinerantes — levamos o futebol ao interior" data-en="Roaming games — we bring football to the interior">Jogos itinerantes — levamos o futebol ao interior</p>
+            </div>
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Transmissão via streaming próprio + TV" data-en="Broadcast via proprietary streaming + TV">Transmissão via streaming próprio + TV</p>
+            </div>
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Governança total — Tribunal Esportivo independente" data-en="Full governance — Independent Sports Tribunal">Governança total — Tribunal Esportivo independente</p>
+            </div>
+            <div class="diff-item">
+              <i class="fas fa-check-circle"></i>
+              <p data-pt="Expansão futura: Futsal, Fut7, Vôlei, MMA, E-Sports" data-en="Future expansion: Futsal, Fut7, Volleyball, MMA, E-Sports">Expansão futura: Futsal, Fut7, Vôlei, MMA, E-Sports</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Visual -->
+        <div class="comp-card timeline-card">
+          <div class="comp-card-header">
+            <i class="fas fa-calendar-alt"></i>
+            <h3 data-pt="Expansão de Modalidades" data-en="Sport Expansion">Expansão de Modalidades</h3>
+          </div>
+          <div class="timeline">
+            <div class="tl-item active">
+              <div class="tl-year">2027</div>
+              <div class="tl-content">
+                <h4 data-pt="Futebol 11 Masculino" data-en="Men's 11-a-side Football">⚽ Futebol 11 Masculino</h4>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2028</div>
+              <div class="tl-content">
+                <h4 data-pt="Futebol Feminino + Fut7" data-en="Women's Football + Fut7">⚽ Futebol Feminino + Fut7</h4>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2029</div>
+              <div class="tl-content">
+                <h4 data-pt="MMA + Vôlei" data-en="MMA + Volleyball">🥊 MMA + Vôlei</h4>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2030+</div>
+              <div class="tl-content">
+                <h4 data-pt="Futsal + E-Sports" data-en="Futsal + E-Sports">🎮 Futsal + E-Sports</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       INVESTORS — PARA INVESTIDORES
+  ═══════════════════════════════════════════ -->
+  <section class="section investors-section" id="investors">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag" data-pt="Oportunidade" data-en="Opportunity">Oportunidade</span>
+        <h2 class="section-title" data-pt="Para Investidores" data-en="For Investors">Para Investidores</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Investor Hero Block -->
+      <div class="investor-hero">
+        <div class="investor-hero-text">
+          <h3 data-pt="Rodada Seed — R$ 5.000.000" data-en="Seed Round — R$ 5,000,000">
+            Rodada Seed — R$ 5.000.000
+          </h3>
+          <p data-pt="Seja um dos primeiros investidores da Royal World League. Adquira 10% de uma franquia estadual pelo preço de fundação — o menor preço histórico — e faça parte do maior projeto esportivo do Brasil."
+             data-en="Be one of the first investors in the Royal World League. Acquire 10% of a state franchise at the founding price — the lowest historical price — and be part of Brazil's greatest sports project.">
+            Seja um dos primeiros investidores da Royal World League. Adquira 10% de uma franquia estadual pelo preço de fundação — o menor preço histórico — e faça parte do maior projeto esportivo do Brasil.
+          </p>
+        </div>
+        <div class="investor-hero-number">
+          <span class="big-number">20x</span>
+          <span class="big-label" data-pt="Potencial de retorno em 20 anos" data-en="Return potential in 20 years">Potencial de retorno em 20 anos</span>
+        </div>
+      </div>
+
+      <!-- What investor gets -->
+      <div class="investor-benefits">
+        <h3 class="benefits-title" data-pt="O que o investidor seed recebe:" data-en="What the seed investor receives:">
+          O que o investidor seed recebe:
+        </h3>
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <i class="fas fa-map-marked-alt"></i>
+            <p data-pt="10% de uma franquia estadual exclusiva" data-en="10% of an exclusive state franchise">10% de uma franquia estadual exclusiva</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-tag"></i>
+            <p data-pt="Precificação de fundador (menor preço histórico)" data-en="Founder pricing (lowest historical price)">Precificação de fundador</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-chart-line"></i>
+            <p data-pt="Participação em receitas da franquia" data-en="Share in franchise revenues">Participação em receitas da franquia</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-redo"></i>
+            <p data-pt="Direito de subscrição nas próximas rodadas" data-en="Subscription rights in future rounds">Direito de subscrição nas próximas rodadas</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-users-cog"></i>
+            <p data-pt="Assento no Conselho Consultivo da Liga Real" data-en="Seat on the Liga Real Advisory Board">Assento no Conselho Consultivo</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-shield-alt"></i>
+            <p data-pt="COF completa + contrato com cláusulas de proteção" data-en="Full COF + contract with protection clauses">COF completa + proteção jurídica</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROI Projection -->
+      <div class="roi-section">
+        <h3 data-pt="Projeção de Retorno — Real São Paulo (exemplo)" data-en="Return Projection — Real São Paulo (example)">
+          Projeção de Retorno — Real São Paulo (exemplo)
+        </h3>
+        <div class="roi-table-wrap">
+          <table class="roi-table">
+            <thead>
+              <tr>
+                <th data-pt="Ano" data-en="Year">Ano</th>
+                <th data-pt="Valuation da Franquia" data-en="Franchise Valuation">Valuation</th>
+                <th data-pt="Valor dos seus 10%" data-en="Value of your 10%">Seus 10%</th>
+                <th data-pt="Retorno" data-en="Return">Retorno</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>2027</td><td>R$ 50M</td><td>R$ 5M</td><td class="roi-neutral">1x</td></tr>
+              <tr><td>2028</td><td>R$ 80M</td><td>R$ 8M</td><td class="roi-good">1,6x</td></tr>
+              <tr><td>2029</td><td>R$ 130M</td><td>R$ 13M</td><td class="roi-good">2,6x</td></tr>
+              <tr><td>2031</td><td>R$ 250M</td><td>R$ 25M</td><td class="roi-great">5x ⭐</td></tr>
+              <tr><td>2035</td><td>R$ 500M</td><td>R$ 50M</td><td class="roi-great">10x ⭐⭐</td></tr>
+              <tr><td>2045</td><td>R$ 1B+</td><td>R$ 100M+</td><td class="roi-legendary">20x 👑</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="roi-disclaimer"
+           data-pt="* Projeções baseadas em benchmarks da MLS. Não constituem garantia de retorno."
+           data-en="* Projections based on MLS benchmarks. Do not constitute a return guarantee.">
+          * Projeções baseadas em benchmarks da MLS. Não constituem garantia de retorno.
+        </p>
+      </div>
+
+      <!-- CTA Block -->
+      <div class="investor-cta-block">
+        <h3 data-pt="Vagas limitadas. Entre para a história." data-en="Limited slots. Be part of history.">
+          Vagas limitadas. Entre para a história.
+        </h3>
+        <p data-pt="Investimento mínimo: R$ 500.000 | Prazo: 2026" data-en="Minimum investment: R$ 500,000 | Deadline: 2026">
+          Investimento mínimo: R$ 500.000 | Prazo: 2026
+        </p>
+        <a href="#contact" class="btn btn-primary btn-large">
+          <span data-pt="Quero ser Investidor" data-en="I want to be an Investor">Quero ser Investidor</span>
+          <i class="fas fa-crown"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       GLOBAL EXPANSION STRIP
+  ═══════════════════════════════════════════ -->
+  <section class="expansion-section">
+    <div class="container">
+      <div class="expansion-content">
+        <div class="expansion-text">
+          <span class="section-tag" data-pt="Expansão Global" data-en="Global Expansion">Expansão Global</span>
+          <h2 data-pt="O Brasil é o começo." data-en="Brazil is just the beginning.">O Brasil é o começo.</h2>
+          <p data-pt="A RWL foi desenhada para o mundo. Argentina, Portugal, México, Colômbia, EUA e muito mais. Um modelo. Infinitos territórios."
+             data-en="RWL was built for the world. Argentina, Portugal, Mexico, Colombia, USA and much more. One model. Infinite territories.">
+            A RWL foi desenhada para o mundo. Argentina, Portugal, México, Colômbia, EUA e muito mais.
+          </p>
+        </div>
+        <div class="expansion-countries">
+          <div class="country-flag" title="Brasil">🇧🇷<span>2027</span></div>
+          <div class="country-flag" title="Argentina">🇦🇷<span>2028</span></div>
+          <div class="country-flag" title="Portugal">🇵🇹<span>2028</span></div>
+          <div class="country-flag" title="México">🇲🇽<span>2029</span></div>
+          <div class="country-flag" title="Colômbia">🇨🇴<span>2029</span></div>
+          <div class="country-flag" title="USA">🇺🇸<span>2030</span></div>
+          <div class="country-flag" title="Espanha">🇪🇸<span>2031</span></div>
+          <div class="country-flag future" title="Mundo">🌍<span>2032+</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT — CONTATO
+  ═══════════════════════════════════════════ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag" data-pt="Fale conosco" data-en="Get in touch">Fale conosco</span>
+        <h2 class="section-title" data-pt="Contato" data-en="Contact">Contato</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h3 data-pt="Pronto para fazer parte da história?" data-en="Ready to be part of history?">
+            Pronto para fazer parte da história?
+          </h3>
+          <p data-pt="Entre em contato para receber o Pitch Deck completo, a COF (Circular de Oferta de Franquia) e agendar uma reunião com o fundador."
+             data-en="Get in touch to receive the full Pitch Deck, the COF (Franchise Offer Circular) and schedule a meeting with the founder.">
+            Entre em contato para receber o Pitch Deck completo, a COF e agendar uma reunião com o fundador.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Chapecó, Santa Catarina — Brasil</span>
+            </div>
+            <div class="contact-detail">
+              <i class="fas fa-envelope"></i>
+              <span>contato@royalworldleague.com</span>
+            </div>
+            <div class="contact-detail">
+              <i class="fab fa-whatsapp"></i>
+              <span>+55 (49) 9 9999-9999</span>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="X/Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-pt="Nome completo" data-en="Full name">Nome completo</label>
+              <input type="text" id="fname" placeholder="Seu nome" data-placeholder-pt="Seu nome" data-placeholder-en="Your name" required />
+            </div>
+            <div class="form-group">
+              <label data-pt="E-mail" data-en="Email">E-mail</label>
+              <input type="email" id="femail" placeholder="seu@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-pt="Telefone / WhatsApp" data-en="Phone / WhatsApp">Telefone / WhatsApp</label>
+              <input type="tel" id="fphone" placeholder="+55 (49) 9 9999-9999" />
+            </div>
+            <div class="form-group">
+              <label data-pt="Interesse" data-en="Interest">Interesse</label>
+              <select id="finterest">
+                <option value="" data-pt="Selecione..." data-en="Select...">Selecione...</option>
+                <option value="investor" data-pt="Investidor de Franquia" data-en="Franchise Investor">Investidor de Franquia</option>
+                <option value="sponsor" data-pt="Patrocinador" data-en="Sponsor">Patrocinador</option>
+                <option value="media" data-pt="Imprensa / Mídia" data-en="Press / Media">Imprensa / Mídia</option>
+                <option value="athlete" data-pt="Atleta" data-en="Athlete">Atleta</option>
+                <option value="other" data-pt="Outro" data-en="Other">Outro</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label data-pt="Mensagem" data-en="Message">Mensagem</label>
+            <textarea id="fmessage" rows="5"
+              placeholder="Conte-nos sobre seu interesse na RWL..."
+              data-placeholder-pt="Conte-nos sobre seu interesse na RWL..."
+              data-placeholder-en="Tell us about your interest in RWL..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span data-pt="Enviar Mensagem" data-en="Send Message">Enviar Mensagem</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <span data-pt="Mensagem enviada! Entraremos em contato em breve." data-en="Message sent! We'll get back to you soon.">
+              Mensagem enviada! Entraremos em contato em breve.
+            </span>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-emblem-sm">⚜</span>
+            <span>Royal World League</span>
+          </div>
+          <p data-pt="A organização esportiva mais respeitada do mundo. Fundada em Chapecó, construída para o planeta."
+             data-en="The world's most respected sports organization. Founded in Chapecó, built for the planet.">
+            A organização esportiva mais respeitada do mundo. Fundada em Chapecó, construída para o planeta.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-pt="Navegação" data-en="Navigation">Navegação</h4>
+          <ul>
+            <li><a href="#home"        data-pt="Início"       data-en="Home">Início</a></li>
+            <li><a href="#about"       data-pt="Sobre a RWL"  data-en="About RWL">Sobre a RWL</a></li>
+            <li><a href="#franchises"  data-pt="Franquias"    data-en="Franchises">Franquias</a></li>
+            <li><a href="#competition" data-pt="Copa Real"    data-en="Copa Real">Copa Real</a></li>
+            <li><a href="#investors"   data-pt="Investidores" data-en="Investors">Investidores</a></li>
+            <li><a href="#contact"     data-pt="Contato"      data-en="Contact">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-pt="Legal" data-en="Legal">Legal</h4>
+          <ul>
+            <li><a href="#" data-pt="Política de Privacidade" data-en="Privacy Policy">Política de Privacidade</a></li>
+            <li><a href="#" data-pt="Termos de Uso"           data-en="Terms of Use">Termos de Uso</a></li>
+            <li><a href="#" data-pt="Código de Ética"         data-en="Code of Ethics">Código de Ética</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 data-pt="Contato" data-en="Contact">Contato</h4>
+          <p>contato@royalworldleague.com</p>
+          <p>Chapecó, SC — Brasil</p>
+          <div class="social-links footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p data-pt="© 2026 Royal World League. Todos os direitos reservados. Documento confidencial — uso restrito."
+           data-en="© 2026 Royal World League. All rights reserved. Confidential document — restricted use.">
+          © 2026 Royal World League. Todos os direitos reservados.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
